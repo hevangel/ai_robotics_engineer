@@ -2,18 +2,28 @@
 
 ## Status at a glance
 
-- **Inventory records:** 277 item/lot/component records (parent assemblies and installed components linked)
-- **Records associated with photographs:** 273
+- **Inventory records:** 278 item/lot/component records (parent assemblies and installed components linked)
+- **Records associated with photographs:** 274
 - **Photo-verified / owner-confirmed hardware:** 244 (some enclosed items owner-confirmed; no working-status implied)
-- **Photo-supported / tentative identifications or packaging only:** 30
+- **Photo-supported / tentative identifications or packaging only:** 31
 - **Previously reported, not yet photographed:** 3
-- **Photo intake records:** 262
+- **Photo intake records:** 263
 
 These are **record and photo counts**, not counts of verified working devices. A photographed retail box does not establish that electronic contents are present unless separately confirmed.
 
 - **Records lacking direct item photographs:** 4 — HW-0002 (Raspberry Pi 5), HW-0003 (Coral USB Accelerator), HW-0005 (AIY Voice Kit) and HW-0069 (micro:bit inside its sealed GO kit box HW-0057). (HW-0008's joystick was photographed in batch 042 and HW-0128's adapter in batch 043; the earlier count of 8 was stale.)
 
-## Latest batch — 044 (8 photographs, 8 new records; vintage portable audio and gamepads)
+## Latest batch — 045 (1 photograph, 1 new record)
+
+| ID | Item | Quantity | Photo |
+| --- | --- | ---: | --- |
+| HW-0280 | Wacom One 14 pen display (boxed) | 1 | `48ebd041….jpg` |
+
+**Confidence notes:** A new arrival reported by the owner; only the retail box is photographed, so the record stays photo_tentative (model certain from the box print, high). The photo binary is stored in the repo (`photos/2026/11/`, EXIF stripped).
+
+[Batch 045 detail](batches/2026-11-30-045.md).
+
+## Earlier batch — 044 (8 photographs, 8 new records; vintage portable audio and gamepads)
 
 | ID | Item | Quantity | Photo |
 | --- | --- | ---: | --- |

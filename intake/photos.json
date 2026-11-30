@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-11-23",
+  "updated_on": "2026-11-30",
   "photos": [
     {
       "id": "P-20261122-001",
@@ -3189,6 +3189,18 @@
       "source_description": "Batch 044: 1000063629.jpg (EXIF 2026-11-23 16:14). 8BitDo Pro 2 gamepad, G Classic colourway (photographed upside down).",
       "item_ids": [
         "HW-0279"
+      ],
+      "notes": "Binary stored in the repo with EXIF stripped."
+    },
+    {
+      "id": "P-20261130-001",
+      "captured_on": "2026-11-30",
+      "processed_on": "2026-11-30",
+      "file": "photos/2026/11/P-20261130-001.jpg",
+      "asset_status": "stored",
+      "source_description": "Batch 045: 48ebd041 image (EXIF 2026-11-30 13:43). Wacom One 14 pen display retail box - box only.",
+      "item_ids": [
+        "HW-0280"
       ],
       "notes": "Binary stored in the repo with EXIF stripped."
     }

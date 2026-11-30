@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-11-23",
+  "updated_on": "2026-11-30",
   "items": [
     {
       "id": "HW-0001",
@@ -7659,6 +7659,31 @@
         "reference": "P-20261123-047"
       },
       "updated_on": "2026-11-23"
+    },
+    {
+      "id": "HW-0280",
+      "category": "display_component",
+      "name": "Wacom One 14 pen display (boxed)",
+      "manufacturer": "Wacom",
+      "model": "Wacom One 14",
+      "variant": "Retail box only: brown Wacom box printed 'Wacom One 14' and 'Pen Display / Écran interactif' with line art of the pen display and its pen; the display itself is not photographed",
+      "quantity": 1,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_tentative",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261130-001"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "Owner reported it as a new arrival on 2026-11-30 with this box photograph. Only the retail box is photographed, so per the inventory rules the record is photo_tentative - a box does not by itself establish the contents. No specifications are recorded beyond the box print.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261130-001"
+      },
+      "updated_on": "2026-11-30"
     }
   ]
 }
