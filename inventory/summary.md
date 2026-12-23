@@ -7,7 +7,7 @@
 - **Photo-verified / owner-confirmed hardware:** 250 (some enclosed items owner-confirmed; no working-status implied)
 - **Photo-supported / tentative identifications or packaging only:** 32
 - **Previously reported, not yet photographed:** 3
-- **Photo intake records:** 272 (268 stored in-repo; 4 group shots logged but withheld — invoices in frame show the owner's home address)
+- **Photo intake records:** 272
 
 These are **record and photo counts**, not counts of verified working devices. A photographed retail box does not establish that electronic contents are present unless separately confirmed.
 
@@ -17,7 +17,7 @@ These are **record and photo counts**, not counts of verified working devices. A
 
 | ID | Item | Quantity | Photo |
 | --- | --- | ---: | --- |
-| HW-0281 | Adafruit TMP117 temperature sensor breakouts (PID 4821) | 2 | group shots (withheld) |
+| HW-0281 | Adafruit TMP117 temperature sensor breakouts (PID 4821) | 2 | group shots (cropped) |
 | HW-0282 | Adafruit Micro-Lipo Charger, USB-C (PID 4410) | 1 | `1000067277.jpg` |
 | HW-0283 | Adafruit 3.7 V 150 mAh LiPo cells (PID 1317) | 2 | `1000067275.jpg` |
 | HW-0284 | JST PH 2-pin cables 100 mm (PID 261) | 2 | `1000067277.jpg` |
@@ -25,7 +25,7 @@ These are **record and photo counts**, not counts of verified working devices. A
 | HW-0286 | Striveday hookup wire spools (2 boxes) | 10 | `1000067272.jpg` |
 | HW-0287 | Carbon fibre rods (bundle) | — | `1000067275.jpg` |
 
-**Confidence notes:** Identifications cross-checked against the Adafruit invoice and DigiKey packing slip visible in the group shots (high). The wire is sealed boxes only, gauge unknown (tentative, medium); the carbon rods' count/size can't be determined (medium, quantity null). The four group shots are logged but their binaries are withheld from this public repo because the invoices show the owner's home address; the five close-ups are stored (`photos/2026/12/`, EXIF stripped).
+**Confidence notes:** Identifications cross-checked against the Adafruit invoice and DigiKey packing slip visible in the group shots (high). The wire is sealed boxes only, gauge unknown (tentative, medium); the carbon rods' count/size can't be determined (medium, quantity null). The four group shots are stored cropped to the items only, at the owner's instruction — the invoices (with his home address) are cropped out of frame; all nine photos are in `photos/2026/12/` with EXIF stripped.
 
 [Batch 046 detail](batches/2026-12-22-046.md).
 

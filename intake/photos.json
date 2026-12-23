@@ -3208,57 +3208,57 @@
       "id": "P-20261222-001",
       "captured_on": "2026-12-22",
       "processed_on": "2026-12-22",
-      "file": null,
-      "asset_status": "not_stored",
+      "file": "photos/2026/12/P-20261222-001.jpg",
+      "asset_status": "stored",
       "source_description": "Batch 046: 1000067268.jpg (EXIF 2026-12-22 14:35). Group shot of the day's deliveries on a quilt: Adafruit and DigiKey invoices, wire boxes, carbon rods, XIAO tins, battery, orange ESD bags.",
       "item_ids": [
         "HW-0281",
         "HW-0286",
         "HW-0287"
       ],
-      "notes": "Binary withheld from the repo: the Adafruit/DigiKey invoices in frame show the owner's home address. Logged for the record; original retained by the owner."
+      "notes": "Stored cropped to the items only, at the owner's instruction (2026-12-22): the original group shot included the Adafruit/DigiKey invoices with the owner's home address, which are cropped out of frame. EXIF stripped."
     },
     {
       "id": "P-20261222-002",
       "captured_on": "2026-12-22",
       "processed_on": "2026-12-22",
-      "file": null,
-      "asset_status": "not_stored",
+      "file": "photos/2026/12/P-20261222-002.jpg",
+      "asset_status": "stored",
       "source_description": "Batch 046: 1000067269.jpg (EXIF 2026-12-22 14:35). Group shot of the deliveries, similar framing.",
       "item_ids": [
         "HW-0281",
         "HW-0286",
         "HW-0287"
       ],
-      "notes": "Binary withheld from the repo: the Adafruit/DigiKey invoices in frame show the owner's home address. Logged for the record; original retained by the owner."
+      "notes": "Stored cropped to the items only, at the owner's instruction (2026-12-22): the original group shot included the Adafruit/DigiKey invoices with the owner's home address, which are cropped out of frame. EXIF stripped."
     },
     {
       "id": "P-20261222-003",
       "captured_on": "2026-12-22",
       "processed_on": "2026-12-22",
-      "file": null,
-      "asset_status": "not_stored",
+      "file": "photos/2026/12/P-20261222-003.jpg",
+      "asset_status": "stored",
       "source_description": "Batch 046: 1000067270.jpg (EXIF 2026-12-22 14:35). Group shot with both invoices legible: Adafruit (2x JST cable PID 261, 1x Micro-Lipo charger PID 4410, 2x 150 mAh cell PID 1317, 2x TMP117 PID 4821) and DigiKey (2x XIAO ESP32-C3).",
       "item_ids": [
         "HW-0281",
         "HW-0286",
         "HW-0287"
       ],
-      "notes": "Binary withheld from the repo: the Adafruit/DigiKey invoices in frame show the owner's home address. Logged for the record; original retained by the owner."
+      "notes": "Stored cropped to the items only, at the owner's instruction (2026-12-22): the original group shot included the Adafruit/DigiKey invoices with the owner's home address, which are cropped out of frame. EXIF stripped."
     },
     {
       "id": "P-20261222-004",
       "captured_on": "2026-12-22",
       "processed_on": "2026-12-22",
-      "file": null,
-      "asset_status": "not_stored",
+      "file": "photos/2026/12/P-20261222-004.jpg",
+      "asset_status": "stored",
       "source_description": "Batch 046: 1000067271.jpg (EXIF 2026-12-22 14:35). Wide group shot of all deliveries including shipping box.",
       "item_ids": [
         "HW-0281",
         "HW-0286",
         "HW-0287"
       ],
-      "notes": "Binary withheld from the repo: the Adafruit/DigiKey invoices in frame show the owner's home address. Logged for the record; original retained by the owner."
+      "notes": "Stored cropped to the items only, at the owner's instruction (2026-12-22): the original group shot included the Adafruit/DigiKey invoices with the owner's home address, which are cropped out of frame. EXIF stripped."
     },
     {
       "id": "P-20261222-005",
