@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-22",
   "items": [
     {
       "id": "HW-0001",
@@ -7684,6 +7684,212 @@
         "reference": "P-20261130-001"
       },
       "updated_on": "2026-11-30"
+    },
+    {
+      "id": "HW-0281",
+      "category": "interface_module",
+      "name": "Adafruit TMP117 ±0.1°C high-accuracy I2C temperature sensor breakouts (STEMMA QT/Qwiic)",
+      "manufacturer": "Adafruit",
+      "model": "TMP117 (Adafruit PID 4821)",
+      "variant": "Two small black breakout boards in orange ESD bags, each with a loose header strip; STEMMA QT/Qwiic connectors per the product listing on the invoice",
+      "quantity": 2,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261222-001",
+        "P-20261222-002",
+        "P-20261222-003",
+        "P-20261222-004"
+      ],
+      "connectivity": [],
+      "interfaces": [
+        "I2C",
+        "STEMMA QT / Qwiic"
+      ],
+      "accessories": [],
+      "notes": "Part of the Adafruit order delivered 2026-12-22 (invoice in the group shots lists 2x PID 4821). The boards are visible in their orange bags in the group photographs; no close-up was taken, and the group shots are withheld from the repo because the invoices in frame show the owner's home address. Working condition unknown.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261222-003"
+      },
+      "updated_on": "2026-12-22"
+    },
+    {
+      "id": "HW-0282",
+      "category": "power",
+      "name": "Adafruit Micro-Lipo Charger for LiPoly batteries, USB Type-C",
+      "manufacturer": "Adafruit",
+      "model": "Micro-Lipo Charger (Adafruit PID 4410)",
+      "variant": "Small black charger board with USB-C input jack, JST-PH battery connector, and silkscreened 5V/D-/D+/GND/BAT pads",
+      "quantity": 1,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261222-009",
+        "P-20261222-008"
+      ],
+      "connectivity": [],
+      "interfaces": [
+        "USB-C (input)",
+        "JST-PH 2-pin (battery)"
+      ],
+      "accessories": [],
+      "notes": "Part of the Adafruit order delivered 2026-12-22 (invoice lists 1x PID 4410). Photographed in its orange ESD bag in close-up. Charge-current configuration not verified; working condition unknown.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261222-009"
+      },
+      "updated_on": "2026-12-22"
+    },
+    {
+      "id": "HW-0283",
+      "category": "power",
+      "name": "Adafruit 3.7 V 150 mAh lithium-ion polymer cells (LP402025)",
+      "manufacturer": "Adafruit",
+      "model": "Lithium Ion Battery 3.7 V 150 mAh (Adafruit PID 1317)",
+      "variant": "Two small pouch cells marked PICELL LP402025 150mAh with red/black JST-PH leads; retail boxes labelled P1317, dated 2022-05-05",
+      "quantity": 2,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261222-008",
+        "P-20261222-007"
+      ],
+      "connectivity": [],
+      "interfaces": [
+        "JST-PH 2-pin"
+      ],
+      "accessories": [],
+      "notes": "Part of the Adafruit order delivered 2026-12-22 (invoice lists 2x PID 1317). One cell photographed out of its box, the second box labelled in frame. Distinct from HW-0219 (600 mAh cells) and HW-0123/HW-0124. Charge state and condition unknown.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261222-007"
+      },
+      "updated_on": "2026-12-22"
+    },
+    {
+      "id": "HW-0284",
+      "category": "cable",
+      "name": "JST PH 2-pin cables, female connector, 100 mm (Adafruit PID 261)",
+      "manufacturer": "Adafruit",
+      "model": "JST PH 2-Pin Cable (Adafruit PID 261)",
+      "variant": "Red/black two-wire pigtails with a white JST-PH female connector at one end and bare wire ends at the other",
+      "quantity": 2,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261222-009"
+      ],
+      "connectivity": [],
+      "interfaces": [
+        "JST-PH 2-pin female"
+      ],
+      "accessories": [],
+      "notes": "Part of the Adafruit order delivered 2026-12-22 (invoice lists 2x PID 261); one cable photographed in its bag in close-up, quantity 2 per the invoice.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261222-009"
+      },
+      "updated_on": "2026-12-22"
+    },
+    {
+      "id": "HW-0285",
+      "category": "microcontroller_board",
+      "name": "Seeed Studio XIAO ESP32-C3 development boards",
+      "manufacturer": "Seeed Studio",
+      "model": "XIAO ESP32-C3",
+      "variant": "Two thumb-sized ESP32-C3 boards with USB-C connectors and castellated edges, each in Seeed Studio's round tin",
+      "quantity": 2,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261222-006",
+        "P-20261222-007"
+      ],
+      "connectivity": [
+        "WiFi",
+        "Bluetooth LE"
+      ],
+      "interfaces": [
+        "USB-C",
+        "WiFi",
+        "Bluetooth LE"
+      ],
+      "accessories": [],
+      "notes": "DigiKey order delivered 2026-12-22 (packing slip lists 2x Seeed XIAO ESP32-C3, DigiKey part 1597-113991054-ND). Boards visible through the tin lids in their ESD bag. Working condition unknown.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261222-006"
+      },
+      "updated_on": "2026-12-22"
+    },
+    {
+      "id": "HW-0286",
+      "category": "electronics_material",
+      "name": "Striveday hookup wire spool assortment (2 boxes, 10 spools)",
+      "manufacturer": "Striveday",
+      "model": null,
+      "variant": "Two retail boxes of five wire spools each (ten colours total across both boxes per the box art); wire gauge and spool length are not printed on the photographed faces",
+      "quantity": 10,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_tentative",
+      "identification_confidence": "medium",
+      "photo_ids": [
+        "P-20261222-005",
+        "P-20261222-001",
+        "P-20261222-002",
+        "P-20261222-003",
+        "P-20261222-004"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "Arrived with the 2026-12-22 deliveries. Only the sealed boxes are photographed, so per the inventory rules the record is photo_tentative; gauge/length unrecorded. One box photographed in close-up, the second in the group shots (withheld from the repo - home address on invoices in frame).",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261222-005"
+      },
+      "updated_on": "2026-12-22"
+    },
+    {
+      "id": "HW-0287",
+      "category": "electronics_material",
+      "name": "Carbon fibre rods (bundle)",
+      "manufacturer": null,
+      "model": null,
+      "variant": "A bundle of long thin black carbon fibre rods in a clear bag; count, length and diameter cannot be determined from the photographs",
+      "quantity": null,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "medium",
+      "photo_ids": [
+        "P-20261222-007",
+        "P-20261222-001",
+        "P-20261222-002",
+        "P-20261222-003",
+        "P-20261222-004"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "Arrived with the 2026-12-22 deliveries, photographed at the edge of the battery close-up and in the group shots (withheld from the repo - home address on invoices in frame). Quantity left null rather than guessed.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261222-007"
+      },
+      "updated_on": "2026-12-22"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-22",
   "photos": [
     {
       "id": "P-20261122-001",
@@ -3201,6 +3201,126 @@
       "source_description": "Batch 045: 48ebd041 image (EXIF 2026-11-30 13:43). Wacom One 14 pen display retail box - box only.",
       "item_ids": [
         "HW-0280"
+      ],
+      "notes": "Binary stored in the repo with EXIF stripped."
+    },
+    {
+      "id": "P-20261222-001",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": null,
+      "asset_status": "not_stored",
+      "source_description": "Batch 046: 1000067268.jpg (EXIF 2026-12-22 14:35). Group shot of the day's deliveries on a quilt: Adafruit and DigiKey invoices, wire boxes, carbon rods, XIAO tins, battery, orange ESD bags.",
+      "item_ids": [
+        "HW-0281",
+        "HW-0286",
+        "HW-0287"
+      ],
+      "notes": "Binary withheld from the repo: the Adafruit/DigiKey invoices in frame show the owner's home address. Logged for the record; original retained by the owner."
+    },
+    {
+      "id": "P-20261222-002",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": null,
+      "asset_status": "not_stored",
+      "source_description": "Batch 046: 1000067269.jpg (EXIF 2026-12-22 14:35). Group shot of the deliveries, similar framing.",
+      "item_ids": [
+        "HW-0281",
+        "HW-0286",
+        "HW-0287"
+      ],
+      "notes": "Binary withheld from the repo: the Adafruit/DigiKey invoices in frame show the owner's home address. Logged for the record; original retained by the owner."
+    },
+    {
+      "id": "P-20261222-003",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": null,
+      "asset_status": "not_stored",
+      "source_description": "Batch 046: 1000067270.jpg (EXIF 2026-12-22 14:35). Group shot with both invoices legible: Adafruit (2x JST cable PID 261, 1x Micro-Lipo charger PID 4410, 2x 150 mAh cell PID 1317, 2x TMP117 PID 4821) and DigiKey (2x XIAO ESP32-C3).",
+      "item_ids": [
+        "HW-0281",
+        "HW-0286",
+        "HW-0287"
+      ],
+      "notes": "Binary withheld from the repo: the Adafruit/DigiKey invoices in frame show the owner's home address. Logged for the record; original retained by the owner."
+    },
+    {
+      "id": "P-20261222-004",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": null,
+      "asset_status": "not_stored",
+      "source_description": "Batch 046: 1000067271.jpg (EXIF 2026-12-22 14:35). Wide group shot of all deliveries including shipping box.",
+      "item_ids": [
+        "HW-0281",
+        "HW-0286",
+        "HW-0287"
+      ],
+      "notes": "Binary withheld from the repo: the Adafruit/DigiKey invoices in frame show the owner's home address. Logged for the record; original retained by the owner."
+    },
+    {
+      "id": "P-20261222-005",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": "photos/2026/12/P-20261222-005.jpg",
+      "asset_status": "stored",
+      "source_description": "Batch 046: 1000067272.jpg (EXIF 2026-12-22 14:35). Striveday hookup wire box (5 spools pictured on the box).",
+      "item_ids": [
+        "HW-0286"
+      ],
+      "notes": "Binary stored in the repo with EXIF stripped."
+    },
+    {
+      "id": "P-20261222-006",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": "photos/2026/12/P-20261222-006.jpg",
+      "asset_status": "stored",
+      "source_description": "Batch 046: 1000067273.jpg (EXIF 2026-12-22 14:35). Two Seeed Studio XIAO ESP32-C3 tins in an ESD bag over the DigiKey packing slip.",
+      "item_ids": [
+        "HW-0285"
+      ],
+      "notes": "Binary stored in the repo with EXIF stripped."
+    },
+    {
+      "id": "P-20261222-007",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": "photos/2026/12/P-20261222-007.jpg",
+      "asset_status": "stored",
+      "source_description": "Batch 046: 1000067275.jpg (EXIF 2026-12-22 14:35). 150 mAh LP402025 cell in its box; carbon fibre rod bundle at left; XIAO tin at right.",
+      "item_ids": [
+        "HW-0283",
+        "HW-0285",
+        "HW-0287"
+      ],
+      "notes": "Binary stored in the repo with EXIF stripped."
+    },
+    {
+      "id": "P-20261222-008",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": "photos/2026/12/P-20261222-008.jpg",
+      "asset_status": "stored",
+      "source_description": "Batch 046: 1000067276.jpg (EXIF 2026-12-22 14:35). Adafruit P1317 battery box label and the Micro-Lipo charger board in its orange bag.",
+      "item_ids": [
+        "HW-0282",
+        "HW-0283"
+      ],
+      "notes": "Binary stored in the repo with EXIF stripped."
+    },
+    {
+      "id": "P-20261222-009",
+      "captured_on": "2026-12-22",
+      "processed_on": "2026-12-22",
+      "file": "photos/2026/12/P-20261222-009.jpg",
+      "asset_status": "stored",
+      "source_description": "Batch 046: 1000067277.jpg (EXIF 2026-12-22 14:35). Micro-Lipo charger close-up (USB-C top, JST-PH bottom) and a JST PH 2-pin cable in its bag.",
+      "item_ids": [
+        "HW-0282",
+        "HW-0284"
       ],
       "notes": "Binary stored in the repo with EXIF stripped."
     }

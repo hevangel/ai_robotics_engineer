@@ -2,18 +2,34 @@
 
 ## Status at a glance
 
-- **Inventory records:** 278 item/lot/component records (parent assemblies and installed components linked)
-- **Records associated with photographs:** 274
-- **Photo-verified / owner-confirmed hardware:** 244 (some enclosed items owner-confirmed; no working-status implied)
-- **Photo-supported / tentative identifications or packaging only:** 31
+- **Inventory records:** 285 item/lot/component records (parent assemblies and installed components linked)
+- **Records associated with photographs:** 281
+- **Photo-verified / owner-confirmed hardware:** 250 (some enclosed items owner-confirmed; no working-status implied)
+- **Photo-supported / tentative identifications or packaging only:** 32
 - **Previously reported, not yet photographed:** 3
-- **Photo intake records:** 263
+- **Photo intake records:** 272 (268 stored in-repo; 4 group shots logged but withheld — invoices in frame show the owner's home address)
 
 These are **record and photo counts**, not counts of verified working devices. A photographed retail box does not establish that electronic contents are present unless separately confirmed.
 
 - **Records lacking direct item photographs:** 4 — HW-0002 (Raspberry Pi 5), HW-0003 (Coral USB Accelerator), HW-0005 (AIY Voice Kit) and HW-0069 (micro:bit inside its sealed GO kit box HW-0057). (HW-0008's joystick was photographed in batch 042 and HW-0128's adapter in batch 043; the earlier count of 8 was stale.)
 
-## Latest batch — 045 (1 photograph, 1 new record)
+## Latest batch — 046 (9 photographs, 7 new records; Adafruit + DigiKey deliveries)
+
+| ID | Item | Quantity | Photo |
+| --- | --- | ---: | --- |
+| HW-0281 | Adafruit TMP117 temperature sensor breakouts (PID 4821) | 2 | group shots (withheld) |
+| HW-0282 | Adafruit Micro-Lipo Charger, USB-C (PID 4410) | 1 | `1000067277.jpg` |
+| HW-0283 | Adafruit 3.7 V 150 mAh LiPo cells (PID 1317) | 2 | `1000067275.jpg` |
+| HW-0284 | JST PH 2-pin cables 100 mm (PID 261) | 2 | `1000067277.jpg` |
+| HW-0285 | Seeed Studio XIAO ESP32-C3 | 2 | `1000067273.jpg` |
+| HW-0286 | Striveday hookup wire spools (2 boxes) | 10 | `1000067272.jpg` |
+| HW-0287 | Carbon fibre rods (bundle) | — | `1000067275.jpg` |
+
+**Confidence notes:** Identifications cross-checked against the Adafruit invoice and DigiKey packing slip visible in the group shots (high). The wire is sealed boxes only, gauge unknown (tentative, medium); the carbon rods' count/size can't be determined (medium, quantity null). The four group shots are logged but their binaries are withheld from this public repo because the invoices show the owner's home address; the five close-ups are stored (`photos/2026/12/`, EXIF stripped).
+
+[Batch 046 detail](batches/2026-12-22-046.md).
+
+## Earlier batch — 045 (1 photograph, 1 new record)
 
 | ID | Item | Quantity | Photo |
 | --- | --- | ---: | --- |
