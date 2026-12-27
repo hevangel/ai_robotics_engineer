@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-26",
   "photos": [
     {
       "id": "P-20261122-001",
@@ -3321,6 +3321,18 @@
       "item_ids": [
         "HW-0282",
         "HW-0284"
+      ],
+      "notes": "Binary stored in the repo with EXIF stripped."
+    },
+    {
+      "id": "P-20261224-001",
+      "captured_on": "2026-12-24",
+      "processed_on": "2026-12-26",
+      "file": "photos/2026/12/P-20261224-001.jpg",
+      "asset_status": "stored",
+      "source_description": "Batch 047: 1000067505.jpg (EXIF 2026-12-24 16:26). BOMEI PACK polyimide tape 2-pack, 10 mm x 33 m rolls.",
+      "item_ids": [
+        "HW-0288"
       ],
       "notes": "Binary stored in the repo with EXIF stripped."
     }

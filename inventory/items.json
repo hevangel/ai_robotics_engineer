@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-26",
   "items": [
     {
       "id": "HW-0001",
@@ -7890,6 +7890,31 @@
         "reference": "P-20261222-007"
       },
       "updated_on": "2026-12-22"
+    },
+    {
+      "id": "HW-0288",
+      "category": "electronics_material",
+      "name": "BOMEI PACK polyimide (Kapton-type) tape, 10 mm × 33 m rolls",
+      "manufacturer": "BOMEI PACK",
+      "model": null,
+      "variant": "2-pack of amber polyimide tape rolls, each 10 mm wide × 33 m (66 m total per the label), printed 'Heat resistance / Electrical insulation / No residue'",
+      "quantity": 2,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261224-001"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "Both rolls photographed in their retail packaging; label fully legible. This is the Kapton tape from the Tello temperature-project buy list. Remaining tape length not estimated.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261224-001"
+      },
+      "updated_on": "2026-12-26"
     }
   ]
 }

@@ -2,18 +2,28 @@
 
 ## Status at a glance
 
-- **Inventory records:** 285 item/lot/component records (parent assemblies and installed components linked)
-- **Records associated with photographs:** 281
-- **Photo-verified / owner-confirmed hardware:** 250 (some enclosed items owner-confirmed; no working-status implied)
+- **Inventory records:** 286 item/lot/component records (parent assemblies and installed components linked)
+- **Records associated with photographs:** 282
+- **Photo-verified / owner-confirmed hardware:** 251 (some enclosed items owner-confirmed; no working-status implied)
 - **Photo-supported / tentative identifications or packaging only:** 32
 - **Previously reported, not yet photographed:** 3
-- **Photo intake records:** 272
+- **Photo intake records:** 273
 
 These are **record and photo counts**, not counts of verified working devices. A photographed retail box does not establish that electronic contents are present unless separately confirmed.
 
 - **Records lacking direct item photographs:** 4 — HW-0002 (Raspberry Pi 5), HW-0003 (Coral USB Accelerator), HW-0005 (AIY Voice Kit) and HW-0069 (micro:bit inside its sealed GO kit box HW-0057). (HW-0008's joystick was photographed in batch 042 and HW-0128's adapter in batch 043; the earlier count of 8 was stale.)
 
-## Latest batch — 046 (9 photographs, 7 new records; Adafruit + DigiKey deliveries)
+## Latest batch — 047 (1 photograph, 1 new record)
+
+| ID | Item | Quantity | Photo |
+| --- | --- | ---: | --- |
+| HW-0288 | BOMEI PACK polyimide (Kapton-type) tape, 10 mm × 33 m rolls | 2 | `1000067505.jpg` |
+
+**Confidence notes:** Both rolls photographed in their packaging with the label fully legible (high) — the Kapton tape from the Tello project buy list. The photo binary is stored in the repo (`photos/2026/12/`, EXIF stripped).
+
+[Batch 047 detail](batches/2026-12-26-047.md).
+
+## Earlier batch — 046 (9 photographs, 7 new records; Adafruit + DigiKey deliveries)
 
 | ID | Item | Quantity | Photo |
 | --- | --- | ---: | --- |
