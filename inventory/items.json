@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-12-26",
+  "updated_on": "2026-12-30",
   "items": [
     {
       "id": "HW-0001",
@@ -7915,6 +7915,131 @@
         "reference": "P-20261224-001"
       },
       "updated_on": "2026-12-26"
+    },
+    {
+      "id": "HW-0289",
+      "category": "electronics_material",
+      "name": "BEEYUIHF rosin paste flux, 30 g tub",
+      "manufacturer": "BEEYUIHF",
+      "model": "#7523",
+      "variant": "Clear tub labelled 'ROSIN PASTE FLUX - Rosin Electronic Soldering Flux (RMA)', mildly activated, net wt 1.05 oz (30 g), operating temp 100-400 C, neutral pH 7.0 +/- 0.3, non-corrosive",
+      "quantity": 1,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261230-001"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "One tub in 1000068522.jpg, label fully legible. Distinct from HW-0045 (MG Chemicals 835-P flux pen).",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261230-001"
+      },
+      "updated_on": "2026-12-30"
+    },
+    {
+      "id": "HW-0290",
+      "category": "electronics_material",
+      "name": "Brass wire soldering iron tip cleaner in round tin",
+      "manufacturer": null,
+      "model": null,
+      "variant": "Coiled brass/copper-coloured cleaning wool visible through the clear lid of a round silver tin (Hakko 599B-style); no brand marking visible",
+      "quantity": 1,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261230-001"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "One tin in 1000068522.jpg. Type is certain from the visible brass wool; maker unknown, so none is recorded.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261230-001"
+      },
+      "updated_on": "2026-12-30"
+    },
+    {
+      "id": "HW-0291",
+      "category": "electronics_material",
+      "name": "BEEYUIHF tip tinner cleaner, 20 g tin",
+      "manufacturer": "BEEYUIHF",
+      "model": "#F1000-20g",
+      "variant": "Small round tin labelled 'Tip Tinner Cleaner - Efficient clean, repair and maintain solder iron tips', 20 g",
+      "quantity": 1,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261230-001"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "One tin in 1000068522.jpg, label fully legible.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261230-001"
+      },
+      "updated_on": "2026-12-30"
+    },
+    {
+      "id": "HW-0292",
+      "category": "electronics_material",
+      "name": "BEEYUIHF desoldering wick, 0.1 in x 5 ft",
+      "manufacturer": "BEEYUIHF",
+      "model": "NC-942-5ft",
+      "variant": "Spool labelled 'DESOLDERING WICK', width 0.1 inch, length 1.5 m / 5 ft, no-clean / low residue, RMA compliant",
+      "quantity": 1,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "high",
+      "photo_ids": [
+        "P-20261230-001"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "One spool in 1000068522.jpg, label fully legible. Distinct from HW-0236 (MG Chemicals Super Wick 0.075 in).",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261230-001"
+      },
+      "updated_on": "2026-12-30"
+    },
+    {
+      "id": "HW-0293",
+      "category": "electronics_material",
+      "name": "Blue soldering sponges (bagged stack)",
+      "manufacturer": null,
+      "model": null,
+      "variant": "Stack of rectangular blue cellulose soldering sponges in a clear zip bag; exact count cannot be determined through the packaging",
+      "quantity": null,
+      "condition": "unknown",
+      "location": null,
+      "verification_status": "photo_verified",
+      "identification_confidence": "medium",
+      "photo_ids": [
+        "P-20261230-001"
+      ],
+      "connectivity": [],
+      "interfaces": [],
+      "accessories": [],
+      "notes": "One bag in 1000068522.jpg. Quantity left null rather than guessed from the stack edges. Fit for any specific iron stand not verified.",
+      "source": {
+        "type": "photo",
+        "reference": "P-20261230-001"
+      },
+      "updated_on": "2026-12-30"
     }
   ]
 }

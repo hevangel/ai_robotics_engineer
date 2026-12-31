@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_on": "2026-12-26",
+  "updated_on": "2026-12-30",
   "photos": [
     {
       "id": "P-20261122-001",
@@ -3333,6 +3333,22 @@
       "source_description": "Batch 047: 1000067505.jpg (EXIF 2026-12-24 16:26). BOMEI PACK polyimide tape 2-pack, 10 mm x 33 m rolls.",
       "item_ids": [
         "HW-0288"
+      ],
+      "notes": "Binary stored in the repo with EXIF stripped."
+    },
+    {
+      "id": "P-20261230-001",
+      "captured_on": "2026-12-30",
+      "processed_on": "2026-12-30",
+      "file": "photos/2026/12/P-20261230-001.jpg",
+      "asset_status": "stored",
+      "source_description": "Batch 048: 1000068522.jpg (EXIF 2026-12-30 11:52). Five soldering consumables on a counter: BEEYUIHF rosin paste flux tub, brass tip-cleaner tin, BEEYUIHF tip tinner, BEEYUIHF desoldering wick spool, bag of blue sponges.",
+      "item_ids": [
+        "HW-0289",
+        "HW-0290",
+        "HW-0291",
+        "HW-0292",
+        "HW-0293"
       ],
       "notes": "Binary stored in the repo with EXIF stripped."
     }

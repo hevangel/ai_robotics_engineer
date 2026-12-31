@@ -2,18 +2,32 @@
 
 ## Status at a glance
 
-- **Inventory records:** 286 item/lot/component records (parent assemblies and installed components linked)
-- **Records associated with photographs:** 282
-- **Photo-verified / owner-confirmed hardware:** 251 (some enclosed items owner-confirmed; no working-status implied)
+- **Inventory records:** 291 item/lot/component records (parent assemblies and installed components linked)
+- **Records associated with photographs:** 287
+- **Photo-verified / owner-confirmed hardware:** 256 (some enclosed items owner-confirmed; no working-status implied)
 - **Photo-supported / tentative identifications or packaging only:** 32
 - **Previously reported, not yet photographed:** 3
-- **Photo intake records:** 273
+- **Photo intake records:** 274
 
 These are **record and photo counts**, not counts of verified working devices. A photographed retail box does not establish that electronic contents are present unless separately confirmed.
 
 - **Records lacking direct item photographs:** 4 — HW-0002 (Raspberry Pi 5), HW-0003 (Coral USB Accelerator), HW-0005 (AIY Voice Kit) and HW-0069 (micro:bit inside its sealed GO kit box HW-0057). (HW-0008's joystick was photographed in batch 042 and HW-0128's adapter in batch 043; the earlier count of 8 was stale.)
 
-## Latest batch — 047 (1 photograph, 1 new record)
+## Latest batch — 048 (1 photograph, 5 new records; soldering consumables)
+
+| ID | Item | Quantity | Photo |
+| --- | --- | ---: | --- |
+| HW-0289 | BEEYUIHF rosin paste flux, 30 g tub (#7523) | 1 | `1000068522.jpg` |
+| HW-0290 | Brass wire soldering iron tip cleaner in round tin | 1 | `1000068522.jpg` |
+| HW-0291 | BEEYUIHF tip tinner cleaner, 20 g tin (#F1000-20g) | 1 | `1000068522.jpg` |
+| HW-0292 | BEEYUIHF desoldering wick, 0.1 in × 5 ft (NC-942-5ft) | 1 | `1000068522.jpg` |
+| HW-0293 | Blue soldering sponges (bagged stack) | — | `1000068522.jpg` |
+
+**Confidence notes:** Labels fully legible (high); the brass cleaner is unbranded and the sponge count can't be determined through the bag (medium, quantity null). The photo binary is stored in the repo (`photos/2026/12/`, EXIF stripped).
+
+[Batch 048 detail](batches/2026-12-30-048.md).
+
+## Earlier batch — 047 (1 photograph, 1 new record)
 
 | ID | Item | Quantity | Photo |
 | --- | --- | ---: | --- |
